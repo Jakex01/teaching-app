@@ -12,10 +12,10 @@
   "dependencies": {
     "@teaching/db": "*",
     "@teaching/shared": "*",
-    "tsx": "^4.23.15",
-    "ws": "^8.21.3"
+    "tsx": "^4.23.16",
+    "ws": "^8.23.2"
   },
   "devDependencies": {
-    "@types/ws": "^8.18.1"
+    "@types/ws": "^8.18.2"
   }
 }
